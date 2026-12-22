@@ -93,3 +93,39 @@ Prathyusha Engineering College
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=nandhitha1812&theme=tokyonight&hide_border=true" />
 </p>
+
+## 🌟 Featured Projects
+
+### 1. BinBridge – Smart Waste Management System
+- Full-stack waste management application.
+- Citizen and Admin dashboards.
+- Report submission, tracking and management.
+- **Tech Stack:** React.js, Node.js, Express.js, MongoDB.
+- [View Project](https://github.com/nandhitha1812/BinBridge)
+
+### 2. Food Ordering & Tracking Management System
+- Web-based food ordering application.
+- Food menu, cart, order placement and tracking.
+- **Tech Stack:** HTML, CSS, JavaScript.
+- [View Project](https://github.com/nandhitha1812/Food-Ordering-Tracking-System)
+
+### 3. E-Commerce Website
+- Online shopping website.
+- Product display, product details and shopping cart.
+- **Tech Stack:** MERN Stack.
+- [View Project](https://github.com/nandhitha1812/E-commerce)
+
+### 4. Student Placement Dashboard
+- Dashboard for student placement information and statistics.
+- **Tech Stack:** HTML, CSS, JavaScript.
+- [View Project](https://github.com/nandhitha1812/Student-Placement-Dashboard)
+
+### 5. Income & Expense Tracker
+- Application to record income and expenses.
+- Balance and monthly summaries.
+- **Tech Stack:** HTML, CSS, JavaScript.
+- [View Project](https://github.com/nandhitha1812/Income-Expense-Tracker)
+
+---
+
+*More projects are available in my GitHub repositories.*
